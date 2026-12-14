@@ -1,6 +1,6 @@
 [Portfolio](https://github.com/osirisnasbre)  /  [Themes](https://github.com/users/osirisnasbre/projects/6)
 
-# Liquid Glass for iPad mini
+# iPad mini Jailbreak
 
 **Technology** · iOS, SpringBoard, Theos, MobileSubstrate
 
