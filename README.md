@@ -1,23 +1,21 @@
-[Portfolio](https://github.com/osirisnasbre)  /  [Themes](https://github.com/users/osirisnasbre/projects/6)
+[Portfolio](https://github.com/osirisnasbre)  /  [iOS Jailbreaking](https://github.com/users/osirisnasbre/projects/12)  /  [Themes](https://github.com/users/osirisnasbre/projects/6)
 
-# iPad mini Jailbreak
+# iPad mini — Jailbreak Customization & Media Tools
 
-**Technology** · iOS, SpringBoard, Theos, MobileSubstrate
+On a first-generation iPad mini running iOS 9.3.5, I used an existing jailbreak to customize the interface and build a media workflow with Linux.
 
-## Overview
+## Liquid Glass on a 7.9-inch display
 
-This project explores how a contemporary glass aesthetic can fit the compact display of the original iPad mini. The home screen combines custom app icons, notification badges and a themed dock with wallpaper selected for the tablet. The lock screen has its own coordinated background.
+The home screen uses separate artwork for icons, badges and the dock. Custom tweaks extend the visual treatment to SpringBoard, Control Center, the keyboard, the Photos grid and the Music app.
 
-The customization continues into Control Center, the keyboard, the Photos grid and the built-in Music app. These surfaces appear at different points in a familiar routine, from unlocking the tablet to finding a song and adjusting playback.
+The tweaks target **armv7** and use **Theos** and **MobileSubstrate**. Diagnostic tools help inspect CPU use, screen behavior and gestures on the tablet.
 
-## Design challenge
+## Getting media onto the device
 
-On a display with limited pixel density, a small badge and a large control panel leave very different amounts of room for detail. Separate artwork for icons, badges and the dock gives each element its own treatment at its intended size. Custom interface adjustments extend the theme into system controls.
+| Destination | Transfer method |
+| --- | --- |
+| Files and books | A Linux watcher checks for changes every 30 seconds while the tablet is connected over USB. |
+| Kodi | Kodi streams videos from a local HTTP server. |
+| Music | Import tools prepare tracks, artwork and playlists for an already configured library. |
 
-## Why there is no download
-
-The interface changes rely on components compiled for the original tablet’s processor and tailored to its system software. The archive also includes a partial record of device preferences. This portfolio entry leaves those device-specific files out.
-
----
-
-**Project showcase** · This repository contains only the project description. The source and release files are private.
+The USB tools use an SSH connection forwarded through the cable. The archive covers selected preferences, theme assets, tweaks and transfer tools. It contains neither a jailbreak installer nor a complete device backup.
