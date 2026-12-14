@@ -36,6 +36,10 @@ SpringBoard, the part of iOS that manages the home screen, is only the beginning
 
 I separated the work into two kinds of changes. Theme bundles carry resources such as icons, badges and dock artwork. Compiled tweaks handle interface behavior and appearance within system processes and individual apps. That split lets me revisit the artwork for an icon independently of the code responsible for the view behind it.
 
+<img src="previews/battery.png" width="48" alt="Battery"> &nbsp; <img src="previews/bluetooth.png" width="48" alt="Bluetooth"> &nbsp; <img src="previews/music.png" width="48" alt="Music"> &nbsp; <img src="previews/notifications.png" width="48" alt="Notifications"> &nbsp; <img src="previews/privacy.png" width="48" alt="Privacy"> &nbsp; <img src="previews/wi-fi.png" width="48" alt="Wi-Fi">
+
+*Dark Settings icons for Battery, Bluetooth, Music, Notifications, Privacy and Wi-Fi.*
+
 ## Inside Photos, Music and the system controls
 
 The Photos work spans the album list, the grid inside an album and the screen used to view a single image. The source separates album data and actions from the controllers that display the grid and viewer. When I inspect an issue with a thumbnail, I can begin with how the grid presents the image. If the wrong set of photos appears, the album selection and data are a better starting point.
