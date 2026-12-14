@@ -17,6 +17,7 @@ I used an existing jailbreak on iOS 9.3.5 to customize the interface and build t
 <details>
 <summary><strong>Contents</strong></summary>
 
+1. [Languages and tools](#languages-and-tools)
 1. [Designing for a 7.9-inch screen](#designing-for-a-79-inch-screen)
 1. [Inside Photos, Music and the system controls](#inside-photos-music-and-the-system-controls)
 1. [How Photos handles a changing library](#how-photos-handles-a-changing-library)
@@ -28,6 +29,15 @@ I used an existing jailbreak on iOS 9.3.5 to customize the interface and build t
 
 </details>
 
+## Languages and tools
+
+| Area | Technology | Role in this project |
+| --- | --- | --- |
+| Interface | Objective-C, UIKit and Photos | The album grid and photo viewer use native views and the system photo library. |
+| Runtime customization | C, Objective-C runtime and MobileSubstrate | The tweaks adjust layout and appearance inside the affected apps. |
+| Build and signing | Shell, Clang and ldid | The build scripts compile the tweaks for ARMv7 and sign the resulting libraries. |
+| Linux media tools | Python and Apple File Conduit (AFC) | The transfer utility checks the destination on the tablet before copying files over USB. |
+
 ## Designing for a 7.9-inch screen
 
 An app icon, a notification badge and the dock occupy very different amounts of space on the home screen. A highlight that gives the dock a visible edge can take up most of a small badge. I kept separate artwork for these elements so that each could be adjusted at the size where it appears. The home screen and lock screen also have their own backgrounds.
@@ -35,10 +45,6 @@ An app icon, a notification badge and the dock occupy very different amounts of 
 SpringBoard, the part of iOS that manages the home screen, is only the beginning of the interaction. Tap Photos and the tablet moves into an album grid. Open a picture and the grid gives way to a viewer. Bring up the keyboard or adjust the volume and another layer appears over the app. The theme needs to account for those transitions as well as the icons that launch each app.
 
 I separated the work into two kinds of changes. Theme bundles carry resources such as icons, badges and dock artwork. Compiled tweaks handle interface behavior and appearance within system processes and individual apps. That split lets me revisit the artwork for an icon independently of the code responsible for the view behind it.
-
-<img src="previews/battery.png" width="48" alt="Battery"> &nbsp; <img src="previews/bluetooth.png" width="48" alt="Bluetooth"> &nbsp; <img src="previews/music.png" width="48" alt="Music"> &nbsp; <img src="previews/notifications.png" width="48" alt="Notifications"> &nbsp; <img src="previews/privacy.png" width="48" alt="Privacy"> &nbsp; <img src="previews/wi-fi.png" width="48" alt="Wi-Fi">
-
-*Dark Settings icons for Battery, Bluetooth, Music, Notifications, Privacy and Wi-Fi.*
 
 ## Inside Photos, Music and the system controls
 
