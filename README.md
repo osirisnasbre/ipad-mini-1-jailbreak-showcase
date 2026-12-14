@@ -54,6 +54,10 @@ Music has its own adjustments for the offline library and the Now Playing screen
 
 Other tweaks cover the keyboard, Control Center, status and volume displays, and the corners of the app switcher. I keep the source and compiled packages together because this device uses **armv7**. The build environment matters when revisiting an older tweak. The project uses **Theos** and **MobileSubstrate**, with Clang and the iOS 9.3 SDK for native utilities.
 
+| Lock screen | Control Center |
+| --- | --- |
+| ![Landscape lock screen with album artwork and five playback controls](previews/lock.png) | ![Translucent Control Center over the lock screen with compact playback controls](previews/control-center.png) |
+
 ## How Photos handles a changing library
 
 Consider a library with enough albums to fill several screens. The person holding the tablet can start typing a search, reverse the order of the albums and scroll to a different row while the device is still preparing images for the first screen. The album names, covers and statistics need to stay together through each of those changes.
@@ -123,6 +127,10 @@ That choice changes what I can expect when I leave home. A PDF that has finished
 For music, copying a file is only one part of the job. The native app needs library entries and artwork associated with the correct tracks. The preparation tools use Python, Mutagen and Pillow to process tracks in batches and keep the artwork alongside the music.
 
 One step reads embedded artwork from an original track, applies the image's orientation and converts it to RGB. The tool makes a thumbnail that fits within 432 × 432 pixels, encodes it as JPEG and writes it into the destination track's cover metadata. It reopens the result to check that the artwork survived the write. This gives me a checkpoint before the batch reaches the tablet.
+
+![Music in landscape with album artwork beside the transport controls](previews/music.png)
+
+*The Now Playing screen gives the cover its own column and keeps the timeline and playback controls together on the right.*
 
 ### Choosing artwork for a batch
 
